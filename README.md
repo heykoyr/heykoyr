@@ -34,9 +34,9 @@ A property intelligence platform built around what residents actually experience
 🌐 [livd.site](https://livd.site) · 💻 [Public repository](https://github.com/heykoyr/livd)
 
 ### 💍 Marriage First: intentional matchmaking
-A marriage-first product for adults, built around shared intentions, discovery and mutual consent. The interactive product is still in development and is not a live matchmaking service.
+A marriage-first product for adults, built around shared intentions, discovery and mutual consent. **Now live.**
 
-🔒 Private product repository · *In development*
+🌐 **[marriagefirst.app](https://marriagefirst.app)** · 🔒 Private repository
 
 ### 🎮 CROOKD: plan the job, play the heist
 A mobile-web heist game where players recruit a crew, plan routes on a blueprint and carry out timed missions. I designed the game and its experience, then directed its implementation.
@@ -58,7 +58,15 @@ A collection of working email design case studies, starting with Diaspora's refe
 
 ## Leading product design
 
-**ChurchApp** and **Diaspora** — leading product design on two mobile products currently in active development, from research and flows through to a shipped design system.
+Leading product design on two mobile products, from research and flows through to a shipped design system.
+
+### 🌍 Diaspora — connect and thrive abroad
+**Live on iOS and Android.**
+
+📱 [App Store](https://apps.apple.com/ng/app/diaspora-connect-thrive/id6480373791) · 🤖 [Google Play](https://play.google.com/store/apps/details?id=mobi.diaspora.app&pcampaignid=web_share)
+
+### ⛪ ChurchApp
+*Launching soon.*
 
 ## What I do
 
