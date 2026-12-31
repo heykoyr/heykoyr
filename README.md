@@ -42,11 +42,11 @@ In December 2026 I led a redesign that brought the app onto one design system: 1
 <a href="assets/diaspora-case-study.pdf">
 <picture>
   <source media="(max-width: 640px)" srcset="assets/diaspora-before-after-mobile.webp">
-  <img src="assets/diaspora-before-after.webp" width="100%" alt="Before and after for three screens: the feed, chats and a community page">
+  <img src="assets/diaspora-before-after.webp" width="100%" alt="Before and after for three screens: the feed, a profile and search filters">
 </picture>
 </a>
 
-<p align="center"><a href="assets/diaspora-case-study.pdf"><b>Read the full case study (PDF, 14 pages)</b></a><br>How it started in Figma, and what changed once I got access to the code.</p>
+<p align="center"><a href="assets/diaspora-case-study.pdf"><b>Read the full case study (PDF, 16 pages)</b></a><br>How it started in Figma, and what changed once I got access to the code.</p>
 
 ## More of my work
 
