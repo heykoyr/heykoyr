@@ -121,6 +121,6 @@ Bible, sermons and church community in one app. It can listen to a service, find
 - **Design the whole system.** Tokens, components, empty states, dark mode and accessibility are part of the first version.
 - **Carry it through to launch.** I stay with a product through the build, testing and store release.
 
-**Tools:** Figma · React Native · Expo · Next.js · TypeScript · Supabase · PostgreSQL
+**Tools:** Figma · Flutter · React Native · Expo · Next.js · TypeScript · Supabase · PostgreSQL
 
 <p align="center"><b>Hiring, or have a product in mind?</b><br><a href="mailto:heykoyr@gmail.com">heykoyr@gmail.com</a></p>
