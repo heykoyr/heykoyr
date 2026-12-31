@@ -31,7 +31,7 @@ I design products end to end: the strategy, the interface and the build. Some I 
   <a href="https://diaspora.mobi"><img src="assets/btn-website.svg" width="98" alt="Visit diaspora.mobi"></a>
 </p>
 
-Moving country can cost you your community. Diaspora helps people abroad find it again, bringing matchmaking, communities, messaging, news and local businesses into one app. **It's live on iOS and Android, with 10K+ downloads on Google Play.**
+Moving country can cost you your community. Diaspora helps people abroad find it again, bringing matchmaking, communities, messaging, news and local businesses into one app, built with Flutter. **It's live on iOS and Android, with 10K+ downloads on Google Play.**
 
 **My role:** I lead product design, from research and user flows through to the design system. I also designed and built the [referral campaign email](https://github.com/heykoyr/email-designs/tree/main/diaspora-referral-campaign), a single HTML file that adapts to desktop, mobile, light and dark.
 
@@ -121,6 +121,6 @@ Bible, sermons and church community in one app. It can listen to a service, find
 - **Design the whole system.** Tokens, components, empty states, dark mode and accessibility are part of the first version.
 - **Carry it through to launch.** I stay with a product through the build, testing and store release.
 
-**Tools:** Figma · React Native · Expo · Next.js · TypeScript · Supabase · PostgreSQL
+**Tools:** Figma · Flutter · React Native · Expo · Next.js · TypeScript · Supabase · PostgreSQL
 
 <p align="center"><b>Hiring, or have a product in mind?</b><br><a href="mailto:heykoyr@gmail.com">heykoyr@gmail.com</a></p>
