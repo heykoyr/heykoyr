@@ -17,7 +17,7 @@ I design products end to end: the strategy, the interface and the build. Some I 
 <a href="https://diaspora.mobi">
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/diaspora-still.webp">
-  <img src="assets/diaspora.webp" width="100%" alt="The Diaspora logo, followed by three app screens: a member profile, the communities feed and a search for Ghanaian food in New York City">
+  <img src="assets/diaspora.webp" width="100%" alt="The Diaspora logo, followed by redesigned app screens: the welcome screen, a community page, a match, business search and the profile">
 </picture>
 </a>
 
@@ -30,6 +30,14 @@ I design products end to end: the strategy, the interface and the build. Some I 
 Moving country can cost you your community. Diaspora helps people abroad find it again, bringing matchmaking, communities, messaging, news and local businesses into one app. **It's live on iOS and Android, with 10K+ downloads on Google Play.**
 
 **My role:** I lead product design, from research and user flows through to the design system. I also designed and built the [referral campaign email](https://github.com/heykoyr/email-designs/tree/main/diaspora-referral-campaign), a single HTML file that adapts to desktop, mobile, light and dark.
+
+### The redesign
+
+In December 2026 I led a redesign that brought the app onto one design system: 19 areas, across iOS and Android. New type, colour, buttons, fields and navigation, plus proper error, loading and empty states.
+
+<a href="assets/diaspora-redesign.pdf"><img src="assets/diaspora-before-after.webp" width="100%" alt="Before and after: the community page with a shorter header, and the report form simplified into one clear form"></a>
+
+<p align="center"><a href="assets/diaspora-redesign.pdf"><b>Read the redesign case study (PDF, 10 pages)</b></a></p>
 
 ## More of my work
 
