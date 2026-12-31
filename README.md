@@ -27,7 +27,7 @@ I design products end to end: the strategy, the interface and the build. Some I 
   <a href="https://diaspora.mobi"><img src="assets/btn-website.svg" height="44" alt="Visit diaspora.mobi"></a>
 </p>
 
-Moving country can cost you your community. Diaspora helps people abroad find it again, bringing matchmaking, communities, messaging, news and local businesses into one app. **It's live on iOS and Android.**
+Moving country can cost you your community. Diaspora helps people abroad find it again, bringing matchmaking, communities, messaging, news and local businesses into one app. **It's live on iOS and Android, with 10K+ downloads on Google Play.**
 
 **My role:** I lead product design, from research and user flows through to the design system. I also designed and built the [referral campaign email](https://github.com/heykoyr/email-designs/tree/main/diaspora-referral-campaign), a single HTML file that adapts to desktop, mobile, light and dark.
 
@@ -42,10 +42,10 @@ Moving country can cost you your community. Diaspora helps people abroad find it
 <p><b>Live</b> · <a href="https://marriagefirst.app">Visit the app</a> · <a href="https://github.com/heykoyr/marriage-first">Case study</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://swiftcartapp.co"><img src="assets/swiftcart.webp" width="100%" alt="The SwiftCart website on desktop and mobile, with the headline One app. Every shop near you."></a>
+<a href="https://github.com/heykoyr/swiftcart"><img src="assets/swiftcart.webp" width="100%" alt="The SwiftCart website on desktop and mobile, with the headline One app. Every shop near you."></a>
 <h3>SwiftCart</h3>
 <p>A delivery marketplace for Nigeria. I couldn't get a payments licence, so I redesigned the business around the delivery companies that already have one.</p>
-<p><b>Pre-launch</b> · <a href="https://swiftcartapp.co">Website</a> · <a href="https://github.com/heykoyr/swiftcart">Case study</a></p>
+<p><b>Pre-launch</b> · <a href="https://github.com/heykoyr/swiftcart">Case study</a> · <a href="https://github.com/heykoyr/swiftcart-site">Website code</a></p>
 </td>
 </tr>
 <tr>
