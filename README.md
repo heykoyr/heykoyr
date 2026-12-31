@@ -46,7 +46,14 @@ In December 2026 I led a redesign that brought the app onto one design system: 1
 </picture>
 </a>
 
-<p align="center"><a href="assets/diaspora-case-study.pdf"><b>Read the full case study (PDF, 16 pages)</b></a><br>How it started in Figma, and what changed once I got access to the code.</p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="assets/diaspora-motion-mobile-still.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/diaspora-motion-still.webp">
+  <source media="(max-width: 640px)" srcset="assets/diaspora-motion-mobile.webp">
+  <img src="assets/diaspora-motion.webp" width="100%" alt="Three Diaspora moments in motion: the app opening, two people matching, and the feed in light and dark mode">
+</picture>
+
+<p align="center"><a href="assets/diaspora-case-study.pdf"><b>Read the full case study (PDF, 29 pages)</b></a><br>How it started in Figma, and what changed once I got access to the code.</p>
 
 ## More of my work
 
