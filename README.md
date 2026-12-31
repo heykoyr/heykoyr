@@ -26,9 +26,9 @@ I design products end to end: the strategy, the interface and the build. Some I 
 </a>
 
 <p align="center">
-  <a href="https://apps.apple.com/app/id6480373791"><img src="assets/btn-app-store.svg" width="208" alt="Download Diaspora on the App Store"></a>
-  <a href="https://play.google.com/store/apps/details?id=mobi.diaspora.app"><img src="assets/btn-google-play.svg" width="208" alt="Get Diaspora on Google Play"></a>
-  <a href="https://diaspora.mobi"><img src="assets/btn-website.svg" width="208" alt="Visit diaspora.mobi"></a>
+  <a href="https://apps.apple.com/app/id6480373791"><img src="assets/btn-app-store.svg" width="98" alt="Download Diaspora on the App Store"></a>
+  <a href="https://play.google.com/store/apps/details?id=mobi.diaspora.app"><img src="assets/btn-google-play.svg" width="98" alt="Get Diaspora on Google Play"></a>
+  <a href="https://diaspora.mobi"><img src="assets/btn-website.svg" width="98" alt="Visit diaspora.mobi"></a>
 </p>
 
 Moving country can cost you your community. Diaspora helps people abroad find it again, bringing matchmaking, communities, messaging, news and local businesses into one app. **It's live on iOS and Android, with 10K+ downloads on Google Play.**
